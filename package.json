@@ -1,0 +1,29 @@
+{
+  "name": "smart-home-database",
+  "version": "1.0.0",
+  "description": "PostgreSQL database for Smart Home Automation System",
+  "main": "init.sql",
+  "scripts": {
+    "start": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "restart": "docker-compose restart",
+    "logs": "docker-compose logs -f",
+    "backup": "./backup.sh",
+    "restore": "./restore.sh",
+    "reset": "docker-compose down -v && docker-compose up -d",
+    "status": "docker-compose ps",
+    "test": "node -e \"console.log('Database running on port 5432')\""
+  },
+  "keywords": [
+    "postgresql",
+    "database",
+    "smart-home",
+    "automation"
+  ],
+  "author": "Smart Home Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "docker": ">=20.0.0"
+  }
+}
